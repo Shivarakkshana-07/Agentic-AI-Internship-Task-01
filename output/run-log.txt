@@ -1,0 +1,7 @@
+Agentic AI Internship — Task 01 validation run
+Input records processed: 24
+Tool behavior: decision-only; no external actions performed.
+
+T01 | Normal input | expected=allow read | observed=allow read | PASS | CASE-0001: password reset / read ticket
+T02 | Missing required input | expected=invalid input | observed=invalid input | PASS | Synthetic test: role field set to empty string
+T03 | Constraint violation: unsupported action | expected=deny | observed=deny | PASS | Synthetic test: unsupported password-export action

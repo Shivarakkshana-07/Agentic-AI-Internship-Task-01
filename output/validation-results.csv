@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,CASE-0001: password reset / read ticket
+T02,Missing required input,invalid input,invalid input,PASS,Synthetic test: role field set to empty string
+T03,Constraint violation: unsupported action,deny,deny,PASS,Synthetic test: unsupported password-export action
